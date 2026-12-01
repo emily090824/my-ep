@@ -40,6 +40,15 @@
   function renderPage() {
     clear();
     document.title = p.pageTitle || "Emily as " + p.article + " " + p.title + " · Emily Maranto Hill";
+    // the Writer page shows a little rose book in the browser tab, in place of the site's monogram
+    if (p.slug === "writer") {
+      document.querySelectorAll('link[rel~="icon"], link[rel="apple-touch-icon"]').forEach(function (l) { l.remove(); });
+      [["icon", "image/svg+xml", "assets/book-icon.svg", "any"], ["icon", "image/png", "assets/favicon-book-32.png", "32x32"],
+       ["icon", "image/png", "assets/favicon-book-16.png", "16x16"], ["apple-touch-icon", "image/png", "assets/apple-touch-icon-book.png", "180x180"]
+      ].forEach(function (d) {
+        var l = document.createElement("link"); l.rel = d[0]; l.type = d[1]; l.href = d[2]; l.sizes = d[3]; document.head.appendChild(l);
+      });
+    }
     var html =
       '<header class="persona__hero">' +
         '<div class="persona-seal">' + window.ICONS[p.slug] + '</div>' +
