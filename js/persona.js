@@ -60,7 +60,7 @@
     if (p.tvwall && window.TVWALL && new URLSearchParams(location.search).has("tvwall")) window.TVWALL.mount(root.querySelector(".persona__summary"), p.tvwall);
     if (p.promo && !document.querySelector(".arc")) {
       root.insertAdjacentHTML("beforebegin", p.promo);
-      // the author's name on a dark green bar across the top, in place of the site masthead's monogram;
+      // the author's name on a dark red bar across the top, in place of the site masthead's monogram;
       // the page starts below the bar, whatever height the name wraps to
       var mast = document.querySelector(".masthead");
       if (mast) {
