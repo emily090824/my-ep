@@ -993,11 +993,11 @@ button.arc__btn { cursor: pointer; }
 /* the Writer page's own palette: coquette pink and paper, with oxblood for accents (no green) */
 body.persona-page--writer { --ivory: #fffef2; --paper: #fffef2; --card: #fffef2; --green-800: #800e13; --green-600: #9b2f33; --green-300: #e9c4c3; --rust: #800e13; }
 
-/* the Writer page's masthead carries the author's name in white on a hot-pink bar;
+/* the Writer page's masthead carries the author's name in white on a dusty-rose bar, the pink of the cover's nail polish;
    it sits at the top of the page and scrolls away with it */
 body.persona-page--writer .masthead {
   position: absolute; justify-content: center; padding: 16px var(--gutter); backdrop-filter: none; border: 0;
-  background: #d6336c; box-shadow: 0 1px 0 rgba(128, 14, 19, 0.25), 0 8px 22px -14px rgba(128, 14, 19, 0.55);
+  background: #b56e69; box-shadow: 0 1px 0 rgba(128, 14, 19, 0.25), 0 8px 22px -14px rgba(128, 14, 19, 0.55);
 }
 .persona-page--writer .masthead .monogram { display: none; }
 body.persona-page--writer main { padding-top: 0; }
@@ -1015,7 +1015,7 @@ body.persona-page--writer .author-head p { border-left-color: rgba(255, 255, 255
 .author-head .eh-book .leaves { fill: none; stroke: currentColor; stroke-width: 0.9; }
 .author-head__name { display: block; font: 400 var(--name)/1.1 "IM Fell English SC", Georgia, serif; letter-spacing: 0.14em; }
 .author-head__line { display: block; margin-top: 5px; font: italic 400 var(--line)/1.2 "IM Fell English", Georgia, serif; letter-spacing: 0.06em; color: #cfd8c9; }
-body.persona-page--writer .author-head__line { color: #ffe6ee; }
+body.persona-page--writer .author-head__line { color: #fff6f2; }
 .author-head__line i { font-style: normal; }
 @media (max-width: 520px) {   /* keep the name on one line on a phone */
   .author-head { --name: 1.22rem; --line: 0.8rem; gap: 12px; }
