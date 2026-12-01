@@ -644,7 +644,7 @@ body:not(.has-desk) main { padding-top: 66px; }
 
 /* ---------- the Writer page: a call for ARC readers, over the plat of Montclair ---------- */
 .arc {
-  --sage: #f4e1e0;
+  --sage: #fffef2;
   color: #800e13;
   display: flex; align-items: center;
   padding: clamp(32px, 5vw, 64px) var(--gutter) clamp(14px, 1.4vw, 20px);
@@ -692,7 +692,7 @@ body:not(.has-desk) main { padding-top: 66px; }
 .arc__copy {
   text-align: center; text-shadow: none;
   padding: clamp(12px, 3vw, 36px) 0;
-  background: radial-gradient(closest-side, rgba(244, 225, 224, 0.82), rgba(244, 225, 224, 0.55) 60%, rgba(244, 225, 224, 0));   /* a sage glow, so the map stays quiet behind the words */
+  background: radial-gradient(closest-side, rgba(255, 254, 242, 0.82), rgba(255, 254, 242, 0.55) 60%, rgba(255, 254, 242, 0));   /* a sage glow, so the map stays quiet behind the words */
 }
 .arc__lead {
   margin: 0 auto; max-width: 16ch;
@@ -775,14 +775,14 @@ button.arc__btn { cursor: pointer; }
 .arc-page > :first-child { position: relative; }
 .arc-page {
   /* one tall plat: the club at the top, the rest of the town running south behind the page */
-  background: #f4e1e0 url(../assets/montclair-plat-pink.jpg) 50% 0 / cover no-repeat;
+  background: #fffef2 url(../assets/montclair-plat-cream.jpg) 50% 0 / cover no-repeat;
   padding-bottom: clamp(48px, 8vw, 110px);
 }
 .arc-quote { padding: 0 var(--gutter) clamp(26px, 3.9vw, 56px); }   /* centred between the banner and the summary */
 .arc-quote blockquote {
   margin: 0 auto; max-width: 900px; text-align: center; color: #800e13;
   padding: clamp(4px, 1vw, 12px) clamp(8px, 3vw, 40px);
-  background: radial-gradient(closest-side, rgba(244, 225, 224, 0.88), rgba(244, 225, 224, 0.6) 65%, rgba(244, 225, 224, 0));
+  background: radial-gradient(closest-side, rgba(255, 254, 242, 0.88), rgba(255, 254, 242, 0.6) 65%, rgba(255, 254, 242, 0));
   text-shadow: none;
 }
 .arc-quote blockquote::before { content: "\201C"; display: block; height: 0.42em; margin-bottom: -0.04em; font: 400 clamp(4rem, 9vw, 7rem)/1 "Petit Formal Script", cursive; opacity: 0.85; }
@@ -991,13 +991,13 @@ button.arc__btn { cursor: pointer; }
    the way back is the rolodex link at the foot of the page, or the rolodex button in the corner */
 .persona-page--writer .site-nav, .persona-page--writer .menu-toggle { display: none !important; }
 /* the Writer page's own palette: coquette pink and paper, with oxblood for accents (no green) */
-body.persona-page--writer { --ivory: #fbf7ef; --paper: #fdfaf4; --card: #fffcf6; --green-800: #800e13; --green-600: #9b2f33; --green-300: #e9c4c3; --rust: #800e13; }
+body.persona-page--writer { --ivory: #fffef2; --paper: #fffef2; --card: #fffef2; --green-800: #800e13; --green-600: #9b2f33; --green-300: #e9c4c3; --rust: #800e13; }
 
 /* the Writer page's masthead carries the author's name on deep green that fades into the map;
    it sits at the top of the page and scrolls away with it */
 body.persona-page--writer .masthead {
   position: absolute; justify-content: center; padding: 16px var(--gutter) 46px; backdrop-filter: none; border: 0; box-shadow: none;
-  background: linear-gradient(180deg, #5e0a0e 0%, #800e13 50%, rgba(128, 14, 19, 0.7) 75%, rgba(128, 14, 19, 0) 100%);
+  background: linear-gradient(180deg, #f2d3d2 0%, #f7e3e1 45%, rgba(251, 241, 238, 0.75) 72%, rgba(255, 254, 242, 0) 100%);
 }
 .persona-page--writer .masthead .monogram { display: none; }
 body.persona-page--writer main { padding-top: 0; }
@@ -1007,12 +1007,15 @@ body.persona-page--writer main { padding-top: 0; }
   --name: clamp(1.45rem, 3vw, 2.3rem); --line: clamp(0.82rem, 1.2vw, 1rem);
   display: flex; align-items: center; gap: clamp(16px, 2vw, 26px); color: #f6f0e1;
 }
+body.persona-page--writer .author-head { color: #800e13; }
+body.persona-page--writer .author-head p { border-left-color: rgba(128, 14, 19, 0.35); }
 .author-head p { margin: 0; padding-left: clamp(16px, 2vw, 26px); border-left: 1px solid rgba(246, 240, 225, 0.35); }
 .author-head .eh-book { flex: none; width: auto; height: calc(var(--name) * 1.1 + 5px + var(--line) * 1.2); }
 .author-head .eh-book .ink { fill: currentColor; }
 .author-head .eh-book .leaves { fill: none; stroke: currentColor; stroke-width: 0.9; }
 .author-head__name { display: block; font: 400 var(--name)/1.1 "IM Fell English SC", Georgia, serif; letter-spacing: 0.14em; }
 .author-head__line { display: block; margin-top: 5px; font: italic 400 var(--line)/1.2 "IM Fell English", Georgia, serif; letter-spacing: 0.06em; color: #cfd8c9; }
+body.persona-page--writer .author-head__line { color: #9b3a3d; }
 .author-head__line i { font-style: normal; }
 @media (max-width: 520px) {   /* keep the name on one line on a phone */
   .author-head { --name: 1.22rem; --line: 0.8rem; gap: 12px; }
