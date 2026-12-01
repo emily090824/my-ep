@@ -645,7 +645,7 @@ body:not(.has-desk) main { padding-top: 66px; }
 /* ---------- the Writer page: a call for ARC readers, over the plat of Montclair ---------- */
 .arc {
   --sage: #fffef2;
-  color: #33302e;
+  color: #57504c;
   display: flex; align-items: center;
   padding: clamp(32px, 5vw, 64px) var(--gutter) clamp(14px, 1.4vw, 20px);
 }
@@ -707,14 +707,14 @@ body:not(.has-desk) main { padding-top: 66px; }
 .arc__btn {
   display: inline-flex; align-items: center; justify-content: center;
   min-width: min(100%, 420px); padding: 0.75em 1.5em; border-radius: 999px;
-  border: 2px solid #33302e; background: #fcf8f0;
-  color: #33302e; text-decoration: none; text-shadow: none;
+  border: 2px solid #57504c; background: #fcf8f0;
+  color: #57504c; text-decoration: none; text-shadow: none;
   box-shadow: 0 1px 2px rgba(84, 30, 32, 0.3), 0 10px 22px -10px rgba(84, 30, 32, 0.55);
   font: 400 clamp(1.25rem, 2.2vw, 1.65rem)/1 "IM Fell English SC", Georgia, serif; letter-spacing: 0.12em;
   transition: background 0.2s, color 0.2s, border-color 0.2s;
 }
-.arc__btn:hover, .arc__btn:focus-visible { background: #33302e; color: #fcf8f0; }
-.arc__btn:focus-visible { outline: 3px solid #33302e; outline-offset: 4px; }
+.arc__btn:hover, .arc__btn:focus-visible { background: #57504c; color: #fcf8f0; }
+.arc__btn:focus-visible { outline: 3px solid #57504c; outline-offset: 4px; }
 @media (max-width: 760px) {
   .arc { min-height: 0; }
   .arc__inner { grid-template-columns: 1fr; }
@@ -725,50 +725,50 @@ body:not(.has-desk) main { padding-top: 66px; }
 /* ---------- the ARC sign-up popup: a card of ivory paper over the sage map ---------- */
 button.arc__btn { cursor: pointer; }
 .signup {
-  padding: 0; border: 0; background: transparent; color: #33302e;
+  padding: 0; border: 0; background: transparent; color: #57504c;
   width: min(560px, calc(100vw - 32px)); max-height: calc(100svh - 32px);
 }
-.signup::backdrop { background: rgba(51, 48, 46, 0.55); backdrop-filter: blur(2px); }
+.signup::backdrop { background: rgba(87, 80, 76, 0.55); backdrop-filter: blur(2px); }
 .signup__card {
   position: relative; margin: 0;
   padding: clamp(28px, 6vw, 48px) clamp(22px, 6vw, 52px) clamp(24px, 5vw, 40px);
   background: #fcf8f0 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 0.4 0 0 0 0 0.3 0 0 0 0 0.15 0 0 0 0.08 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
   border-radius: 3px; text-align: center;
   box-shadow: 0 2px 4px rgba(84, 30, 32, 0.3), 0 30px 60px -20px rgba(84, 30, 32, 0.6);
-  outline: 1px solid #33302e; outline-offset: -12px;          /* an inked double rule, like the cover label */
+  outline: 1px solid #57504c; outline-offset: -12px;          /* an inked double rule, like the cover label */
 }
-.signup__card::before { content: ""; position: absolute; inset: 16px; border: 1px solid rgba(51, 48, 46, 0.35); pointer-events: none; }
+.signup__card::before { content: ""; position: absolute; inset: 16px; border: 1px solid rgba(87, 80, 76, 0.35); pointer-events: none; }
 .signup__close:focus:not(:focus-visible) { outline: none; }
 .signup__close {
   position: absolute; top: 18px; right: 22px; z-index: 1;
-  border: 0; background: none; cursor: pointer; color: #33302e;
+  border: 0; background: none; cursor: pointer; color: #57504c;
   font: 400 1.9rem/1 "IM Fell English", Georgia, serif;
 }
-.signup__lead { margin: 0; font: italic 400 1.3rem/1.2 "IM Fell English", Georgia, serif; color: #33302e; }
-.signup__title { margin: 2px 0 10px; font: 400 clamp(2rem, 6vw, 2.8rem)/1.3 "Petit Formal Script", cursive; color: #33302e; }
-.signup__note { margin: 0 auto 22px; max-width: 40ch; font: 400 1rem/1.5 var(--body); color: #33302e; }
+.signup__lead { margin: 0; font: italic 400 1.3rem/1.2 "IM Fell English", Georgia, serif; color: #57504c; }
+.signup__title { margin: 2px 0 10px; font: 400 clamp(2rem, 6vw, 2.8rem)/1.3 "Petit Formal Script", cursive; color: #57504c; }
+.signup__note { margin: 0 auto 22px; max-width: 40ch; font: 400 1rem/1.5 var(--body); color: #57504c; }
 .signup__row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 20px; }
 .signup__field { display: block; text-align: left; margin: 0 0 18px; }
-.signup__field label { display: block; font: 400 0.95rem "IM Fell English SC", Georgia, serif; letter-spacing: 0.08em; color: #33302e; }
+.signup__field label { display: block; font: 400 0.95rem "IM Fell English SC", Georgia, serif; letter-spacing: 0.08em; color: #57504c; }
 .signup__field input {
-  width: 100%; padding: 6px 2px 5px; border: 0; border-bottom: 1.5px solid #33302e; background: transparent;
-  font: 400 1.1rem var(--body); color: #33302e; border-radius: 0;
+  width: 100%; padding: 6px 2px 5px; border: 0; border-bottom: 1.5px solid #57504c; background: transparent;
+  font: 400 1.1rem var(--body); color: #57504c; border-radius: 0;
 }
-.signup__field input:focus { outline: none; border-bottom-color: #33302e; box-shadow: 0 1.5px 0 #33302e; }
-.signup__consent { display: flex; gap: 10px; align-items: flex-start; text-align: left; margin: 6px 0 24px; font: 400 0.92rem/1.45 var(--body); color: #33302e; cursor: pointer; }
-.signup__consent input { flex: none; width: 18px; height: 18px; margin: 2px 0 0; accent-color: #33302e; }
+.signup__field input:focus { outline: none; border-bottom-color: #57504c; box-shadow: 0 1.5px 0 #57504c; }
+.signup__consent { display: flex; gap: 10px; align-items: flex-start; text-align: left; margin: 6px 0 24px; font: 400 0.92rem/1.45 var(--body); color: #57504c; cursor: pointer; }
+.signup__consent input { flex: none; width: 18px; height: 18px; margin: 2px 0 0; accent-color: #57504c; }
 .signup__submit {
   display: inline-flex; justify-content: center; min-width: min(100%, 300px); padding: 0.7em 1.6em; border-radius: 999px; cursor: pointer;
-  border: 2px solid #33302e; background: #33302e; color: #fcf8f0;
+  border: 2px solid #57504c; background: #57504c; color: #fcf8f0;
   font: 400 1.3rem/1 "IM Fell English SC", Georgia, serif; letter-spacing: 0.12em;
   transition: background 0.2s, color 0.2s;
 }
-.signup__submit:hover, .signup__submit:focus-visible { background: #fcf8f0; color: #33302e; }
+.signup__submit:hover, .signup__submit:focus-visible { background: #fcf8f0; color: #57504c; }
 [hidden] { display: none !important; }
-.signup__msg.is-done { color: #33302e; font-size: 1.15rem; }
+.signup__msg.is-done { color: #57504c; font-size: 1.15rem; }
 .signup__submit:disabled { opacity: 0.6; cursor: wait; }
-.signup__fine { margin: 12px 0 0; font: italic 400 0.92rem "IM Fell English", Georgia, serif; color: #33302e; }
-.signup__msg { min-height: 1.4em; margin: 14px 0 0; font: italic 400 1rem "IM Fell English", Georgia, serif; color: #33302e; }
+.signup__fine { margin: 12px 0 0; font: italic 400 0.92rem "IM Fell English", Georgia, serif; color: #57504c; }
+.signup__msg { min-height: 1.4em; margin: 14px 0 0; font: italic 400 1rem "IM Fell English", Georgia, serif; color: #57504c; }
 @media (max-width: 520px) { .signup__row { grid-template-columns: 1fr; } }
 
 /* ---------- the rest of the Writer page: the map runs on below the banner ---------- */
@@ -780,7 +780,7 @@ button.arc__btn { cursor: pointer; }
 }
 .arc-quote { padding: 0 var(--gutter) clamp(26px, 3.9vw, 56px); }   /* centred between the banner and the summary */
 .arc-quote blockquote {
-  margin: 0 auto; max-width: 900px; text-align: center; color: #33302e;
+  margin: 0 auto; max-width: 900px; text-align: center; color: #57504c;
   padding: clamp(4px, 1vw, 12px) clamp(8px, 3vw, 40px);
   background: radial-gradient(closest-side, rgba(255, 254, 242, 0.88), rgba(255, 254, 242, 0.6) 65%, rgba(255, 254, 242, 0));
   text-shadow: none;
@@ -797,15 +797,15 @@ button.arc__btn { cursor: pointer; }
   background: #fcf8f0 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 0.4 0 0 0 0 0.3 0 0 0 0 0.15 0 0 0 0.08 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
   color: #2f2219; border-radius: 3px;
   box-shadow: 0 2px 4px rgba(84, 30, 32, 0.3), 0 30px 60px -24px rgba(84, 30, 32, 0.6);
-  outline: 1px solid #33302e; outline-offset: -12px;
+  outline: 1px solid #57504c; outline-offset: -12px;
 }
-.arc-sheet::before { content: ""; position: absolute; inset: 16px; border: 1px solid rgba(51, 48, 46, 0.35); pointer-events: none; }
-.arc-sheet__kicker { margin: 0 0 22px; text-align: center; font: 400 1.05rem "IM Fell English SC", Georgia, serif; letter-spacing: 0.16em; color: #33302e; }
+.arc-sheet::before { content: ""; position: absolute; inset: 16px; border: 1px solid rgba(87, 80, 76, 0.35); pointer-events: none; }
+.arc-sheet__kicker { margin: 0 0 22px; text-align: center; font: 400 1.05rem "IM Fell English SC", Georgia, serif; letter-spacing: 0.16em; color: #57504c; }
 .arc-blurb, .arc-author { width: min(1100px, calc(100% - 2 * var(--gutter))); }
 .arc-blurb__hook, .arc-blurb__comps { max-width: 760px; margin-left: auto !important; margin-right: auto !important; }
 /* the body reads in two columns across the wide sheet, so the lines stay a comfortable length */
 /* the text flows down one column and into the next; the browser balances them so both end level */
-.arc-blurb__body { --g: clamp(24px, 3vw, 40px); column-count: 2; column-gap: calc(2 * var(--g)); column-rule: 1px solid rgba(51, 48, 46, 0.18); column-fill: balance; }
+.arc-blurb__body { --g: clamp(24px, 3vw, 40px); column-count: 2; column-gap: calc(2 * var(--g)); column-rule: 1px solid rgba(87, 80, 76, 0.18); column-fill: balance; }
 .arc-blurb__col { display: contents; }
 .arc-blurb__body p { break-inside: auto; orphans: 2; widows: 2; }
 .arc-blurb__body .arc-blurb__turn { break-inside: avoid; break-after: avoid; }
@@ -816,17 +816,17 @@ button.arc__btn { cursor: pointer; }
   .arc-blurb__body { column-count: 1; }
 }
 .arc-blurb p { margin: 0 0 1.05em; font: 400 clamp(1.05rem, 1.6vw, 1.18rem)/1.7 var(--body); }
-.arc-blurb .arc-blurb__hook { margin: 0 0 0.35em; text-align: center; font: italic 400 clamp(1.35rem, 2.6vw, 1.75rem)/1.35 "IM Fell English", Georgia, serif; color: #33302e; }
+.arc-blurb .arc-blurb__hook { margin: 0 0 0.35em; text-align: center; font: italic 400 clamp(1.35rem, 2.6vw, 1.75rem)/1.35 "IM Fell English", Georgia, serif; color: #57504c; }
 .arc-blurb .arc-blurb__hook--2 { margin-top: 0.55em; margin-bottom: 2.2em; }
-.arc-blurb .arc-blurb__hook--2::after { content: ""; display: block; width: 80px; margin: 22px auto 0; border-top: 1px solid rgba(51, 48, 46, 0.45); }
-.arc-blurb .arc-blurb__turn { font: italic 400 clamp(1.15rem, 1.9vw, 1.35rem)/1.4 "IM Fell English", Georgia, serif; text-align: center; margin: 0 0 1em; color: #33302e; }
-.arc-blurb .arc-blurb__comps { margin-top: 2.4em; padding-top: 1.8em; margin-bottom: 0; border-top: 1px solid rgba(51, 48, 46, 0.3); font-style: italic; color: #33302e; }
+.arc-blurb .arc-blurb__hook--2::after { content: ""; display: block; width: 80px; margin: 22px auto 0; border-top: 1px solid rgba(87, 80, 76, 0.45); }
+.arc-blurb .arc-blurb__turn { font: italic 400 clamp(1.15rem, 1.9vw, 1.35rem)/1.4 "IM Fell English", Georgia, serif; text-align: center; margin: 0 0 1em; color: #57504c; }
+.arc-blurb .arc-blurb__comps { margin-top: 2.4em; padding-top: 1.8em; margin-bottom: 0; border-top: 1px solid rgba(87, 80, 76, 0.3); font-style: italic; color: #57504c; }
 .arc-blurb__comps em { font-style: normal; }
-.arc-blurb__comps .sc { font: 400 1.05em "IM Fell English SC", Georgia, serif; font-style: normal; letter-spacing: 0.06em; color: #33302e; }
+.arc-blurb__comps .sc { font: 400 1.05em "IM Fell English SC", Georgia, serif; font-style: normal; letter-spacing: 0.06em; color: #57504c; }
 .arc-sheet__cta { margin-top: 2.8em; text-align: center; }
-.arc-sheet__cta p { margin: 0 0 14px; font: italic 400 1.25rem "IM Fell English", Georgia, serif; color: #33302e; text-align: center; }
-.arc__btn--dark { background: #33302e; color: #fcf8f0; }
-.arc__btn--dark:hover, .arc__btn--dark:focus-visible { background: #fcf8f0; color: #33302e; }
+.arc-sheet__cta p { margin: 0 0 14px; font: italic 400 1.25rem "IM Fell English", Georgia, serif; color: #57504c; text-align: center; }
+.arc__btn--dark { background: #57504c; color: #fcf8f0; }
+.arc__btn--dark:hover, .arc__btn--dark:focus-visible { background: #fcf8f0; color: #57504c; }
 
 /* questions about the book: each one folds open under a hand-drawn country-club ornament */
 .arc-faq { width: min(1100px, calc(100% - 2 * var(--gutter))); }
@@ -843,17 +843,17 @@ button.arc__btn { cursor: pointer; }
 @media (max-width: 760px) { .arc-faq__art img { opacity: 0.34; } }
 .arc-faq .arc-sheet__kicker { font-size: clamp(1.3rem, 2vw, 1.5rem); }
 @media (max-width: 480px) { .arc-faq .arc-sheet__kicker { font-size: 1.08rem; letter-spacing: 0.1em; } }
-.arc-faq .arc-sheet__kicker::after { content: ""; display: block; width: 80px; margin: 18px auto 0; border-top: 1px solid rgba(51, 48, 46, 0.45); }
+.arc-faq .arc-sheet__kicker::after { content: ""; display: block; width: 80px; margin: 18px auto 0; border-top: 1px solid rgba(87, 80, 76, 0.45); }
 .arc-faq { padding-bottom: clamp(30px, 4vw, 44px); }
 .arc-faq__list { border-bottom: 0; }
-.arc-faq__list::after { content: ""; display: block; width: 80px; margin: clamp(20px, 3vw, 30px) auto 0; border-top: 1px solid rgba(51, 48, 46, 0.45); }
-.arc-faq__item { border-top: 1px solid rgba(51, 48, 46, 0.3); }
+.arc-faq__list::after { content: ""; display: block; width: 80px; margin: clamp(20px, 3vw, 30px) auto 0; border-top: 1px solid rgba(87, 80, 76, 0.45); }
+.arc-faq__item { border-top: 1px solid rgba(87, 80, 76, 0.3); }
 .arc-faq__item summary {
   display: grid; grid-template-columns: 82px minmax(0, 1fr) 28px; gap: clamp(14px, 2.4vw, 26px); align-items: center;
   padding: 20px 4px; cursor: pointer; list-style: none;
 }
 .arc-faq__item summary::-webkit-details-marker { display: none; }
-.arc-faq__item summary:focus-visible { outline: 2px solid #33302e; outline-offset: 2px; }
+.arc-faq__item summary:focus-visible { outline: 2px solid #57504c; outline-offset: 2px; }
 .arc-faq__icon {
   width: 78px; height: 78px; padding: 6px; overflow: hidden; border-radius: 50%;
   background: rgba(248, 243, 230, 0.4); border: 1px solid rgba(36, 31, 26, 0.6);
@@ -874,10 +874,10 @@ button.arc__btn { cursor: pointer; }
 .arc-faq__icon .i .h2 { stroke: #f1e3b8; stroke-width: 0.45; opacity: .5; }
 .arc-faq__icon .i .dt { fill: #241f1a; stroke: none; }
 .arc-faq__icon .i .h { stroke: #fff; stroke-width: 1.1; }
-.arc-faq__q { font: italic 400 clamp(1.15rem, 1.9vw, 1.38rem)/1.4 "IM Fell English", Georgia, serif; color: #33302e; text-wrap: pretty; max-width: 26em; }
+.arc-faq__q { font: italic 400 clamp(1.15rem, 1.9vw, 1.38rem)/1.4 "IM Fell English", Georgia, serif; color: #57504c; text-wrap: pretty; max-width: 26em; }
 .arc-faq__toggle { position: relative; width: 28px; height: 28px; }
 .arc-faq__toggle::before, .arc-faq__toggle::after {
-  content: ""; position: absolute; left: 6px; right: 6px; top: 50%; border-top: 1.5px solid #33302e; transition: transform 0.3s ease;
+  content: ""; position: absolute; left: 6px; right: 6px; top: 50%; border-top: 1.5px solid #57504c; transition: transform 0.3s ease;
 }
 .arc-faq__toggle::after { transform: rotate(90deg); }
 .arc-faq__item[open] .arc-faq__toggle::after { transform: rotate(0deg); }
@@ -885,8 +885,8 @@ button.arc__btn { cursor: pointer; }
 .arc-faq__a { padding: 0 calc(28px + clamp(14px, 2.4vw, 26px)) 26px calc(82px + clamp(14px, 2.4vw, 26px)); }
 .arc-faq__a p { margin: 0 0 1em; font: 400 clamp(1.05rem, 1.6vw, 1.15rem)/1.7 var(--body); text-wrap: pretty; }
 .arc-faq__a p:last-child { margin-bottom: 0; }
-.arc-faq__a .arc-faq__lead { font: italic 400 clamp(1.12rem, 1.8vw, 1.28rem)/1.45 "IM Fell English", Georgia, serif; color: #33302e; }
-.arc-faq__a .sc { font: 400 1.05em "IM Fell English SC", Georgia, serif; letter-spacing: 0.06em; color: #33302e; }
+.arc-faq__a .arc-faq__lead { font: italic 400 clamp(1.12rem, 1.8vw, 1.28rem)/1.45 "IM Fell English", Georgia, serif; color: #57504c; }
+.arc-faq__a .sc { font: 400 1.05em "IM Fell English SC", Georgia, serif; letter-spacing: 0.06em; color: #57504c; }
 @media (max-width: 760px) {
   .arc-faq__item summary { grid-template-columns: 62px minmax(0, 1fr) 24px; gap: 14px; padding: 16px 0; }
   .arc-faq__icon { width: 58px; height: 58px; padding: 4px; }
@@ -896,12 +896,12 @@ button.arc__btn { cursor: pointer; }
 
 .arc-author { display: grid; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr); gap: clamp(22px, 5vw, 64px); align-items: center; margin-bottom: 0; }
 .arc-author__text { max-width: 60ch; }
-.arc-author__portrait { margin: 0; justify-self: center; width: min(280px, 100%); aspect-ratio: 3 / 4; padding: 8px; border: 1px solid #33302e; border-radius: 50%; }
+.arc-author__portrait { margin: 0; justify-self: center; width: min(280px, 100%); aspect-ratio: 3 / 4; padding: 8px; border: 1px solid #57504c; border-radius: 50%; }
 .arc-author__portrait img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; border-radius: 50%; filter: sepia(0.12); }
 .arc-author .arc-sheet__kicker { text-align: left; margin-bottom: 4px; }
-.arc-author__name { margin: 0 0 14px; font: 400 clamp(2.2rem, 4.4vw, 3.2rem)/1.25 "Petit Formal Script", cursive; color: #33302e; }
+.arc-author__name { margin: 0 0 14px; font: 400 clamp(2.2rem, 4.4vw, 3.2rem)/1.25 "Petit Formal Script", cursive; color: #57504c; }
 .arc-author p:not(.arc-sheet__kicker) { margin: 0 0 0.9em; font: 400 1.08rem/1.65 var(--body); }
-.arc-author a { color: #33302e; }
+.arc-author a { color: #57504c; }
 @media (max-width: 760px) {
   .arc-author { grid-template-columns: 1fr; text-align: center; }
   .arc-author__portrait { width: min(200px, 60%); }
@@ -910,33 +910,33 @@ button.arc__btn { cursor: pointer; }
 }
 
 /* the running count of ARC readers */
-.arc__count { margin: 18px 0 0; font: italic 400 clamp(1.05rem, 1.6vw, 1.25rem)/1.3 "IM Fell English", Georgia, serif; color: #33302e; }
+.arc__count { margin: 18px 0 0; font: italic 400 clamp(1.05rem, 1.6vw, 1.25rem)/1.3 "IM Fell English", Georgia, serif; color: #57504c; }
 .arc__count-n { font: 400 1.25em/1 var(--body); font-style: normal; font-variant-numeric: lining-nums tabular-nums; letter-spacing: 0.02em; margin: 0 0.06em; }
 .arc__count abbr { text-decoration: none; }
-.arc-sheet .arc__count { color: #33302e; margin-top: 14px; text-shadow: none; }
+.arc-sheet .arc__count { color: #57504c; margin-top: 14px; text-shadow: none; }
 
 /* red is kept for the huge titles and the buttons; everything else, emphasis included, is one dark grey */
 .persona-page--writer .arc__title,
-.persona-page--writer .signup__title { color: #800e13; }
+.persona-page--writer .signup__title { color: #b56e69; }
 .persona-page--writer .arc-sheet__kicker, .persona-page--writer .arc-quote footer,
 .persona-page--writer .arc-blurb p, .persona-page--writer .arc-blurb .arc-blurb__hook, .persona-page--writer .arc-blurb .arc-blurb__turn,
 .persona-page--writer .arc-blurb .arc-blurb__comps, .persona-page--writer .arc-blurb__comps .sc,
 .persona-page--writer .arc-faq__q, .persona-page--writer .arc-faq__a p, .persona-page--writer .arc-faq__a .arc-faq__lead, .persona-page--writer .arc-faq__a .sc,
 .persona-page--writer .arc-author p, .persona-page--writer .arc-author__name, .persona-page--writer .arc-sheet__cta p,
-.persona-page--writer .arc-sheet .arc__count, .persona-page--writer .arc__lead { color: #33302e; }
-.persona-page--writer .arc-quote blockquote::before { color: #33302e; opacity: 0.35; }
-.persona-page--writer .arc-author a, .persona-page--writer .arc-faq__a a { color: #33302e; }
-.persona-page--writer .arc__btn { border-color: #800e13; color: #800e13; }
+.persona-page--writer .arc-sheet .arc__count, .persona-page--writer .arc__lead { color: #57504c; }
+.persona-page--writer .arc-quote blockquote::before { color: #57504c; opacity: 0.35; }
+.persona-page--writer .arc-author a, .persona-page--writer .arc-faq__a a { color: #57504c; }
+.persona-page--writer .arc__btn { border-color: #b56e69; color: #b56e69; }
 .persona-page--writer .arc__btn:hover, .persona-page--writer .arc__btn:focus-visible,
-.persona-page--writer .arc__btn--dark { background: #800e13; border-color: #800e13; color: #fffef2; }
-.persona-page--writer .arc__btn--dark:hover, .persona-page--writer .arc__btn--dark:focus-visible { background: #fffef2; color: #800e13; }
-.persona-page--writer .signup__submit { background: #800e13; border-color: #800e13; color: #fffef2; }
-.persona-page--writer .signup__submit:hover, .persona-page--writer .signup__submit:focus-visible { background: #fffef2; color: #800e13; }
-.persona-page--writer .signup__consent input { accent-color: #33302e; }
+.persona-page--writer .arc__btn--dark { background: #b56e69; border-color: #b56e69; color: #fffef2; }
+.persona-page--writer .arc__btn--dark:hover, .persona-page--writer .arc__btn--dark:focus-visible { background: #fffef2; color: #b56e69; }
+.persona-page--writer .signup__submit { background: #b56e69; border-color: #b56e69; color: #fffef2; }
+.persona-page--writer .signup__submit:hover, .persona-page--writer .signup__submit:focus-visible { background: #fffef2; color: #b56e69; }
+.persona-page--writer .signup__consent input { accent-color: #57504c; }
 /* the rest of the Writer page: labels and links in grey; only the solid buttons keep red */
 .persona-page--writer .works__label, .persona-page--writer .works h4, .persona-page--writer .works .fold-toggle,
-.persona-page--writer .works__more a, .persona-page--writer .works a:not(.btn), .persona-page--writer .works__cite a { color: #33302e; }
-.persona-page--writer .btn--solid { background: #800e13; border-color: #800e13; color: #fffef2; }
+.persona-page--writer .works__more a, .persona-page--writer .works a:not(.btn), .persona-page--writer .works__cite a { color: #57504c; }
+.persona-page--writer .btn--solid { background: #b56e69; border-color: #b56e69; color: #fffef2; }
 
 /* ---------- Writer page: other published work, back on the ivory page ---------- */
 .works { max-width: 1100px; margin: 0 auto; padding: clamp(48px, 8vw, 96px) var(--gutter) clamp(24px, 4vw, 48px); }
@@ -1007,7 +1007,7 @@ button.arc__btn { cursor: pointer; }
 .fold-toggle {
   display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; margin: 10px 0 0; padding: 12px 0;
   border: 0; border-top: 1px solid rgba(128, 14, 19, 0.25); background: none; cursor: pointer;
-  font: 400 1.05rem "IM Fell English SC", Georgia, serif; letter-spacing: 0.1em; color: #33302e;
+  font: 400 1.05rem "IM Fell English SC", Georgia, serif; letter-spacing: 0.1em; color: #57504c;
 }
 .fold-toggle::after { content: ""; width: 7px; height: 7px; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: translateY(-3px) rotate(45deg); transition: transform 0.2s; }
 .fold-toggle[aria-expanded="true"]::after { transform: translateY(2px) rotate(-135deg); }
@@ -1017,7 +1017,7 @@ button.arc__btn { cursor: pointer; }
    the way back is the rolodex link at the foot of the page, or the rolodex button in the corner */
 .persona-page--writer .site-nav, .persona-page--writer .menu-toggle { display: none !important; }
 /* the Writer page's own palette: coquette pink and paper, with oxblood for accents (no green) */
-body.persona-page--writer { --ivory: #fffef2; --paper: #fffef2; --card: #fffef2; --green-800: #33302e; --green-600: #5a5452; --green-300: #d9d3cf; --rust: #33302e; }
+body.persona-page--writer { --ivory: #fffef2; --paper: #fffef2; --card: #fffef2; --green-800: #57504c; --green-600: #5a5452; --green-300: #d9d3cf; --rust: #57504c; }
 
 /* the Writer page's masthead carries the author's name in white on a dusty-rose bar, the pink of the cover's nail polish;
    it sits at the top of the page and scrolls away with it */
