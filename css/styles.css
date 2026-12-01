@@ -754,7 +754,7 @@ button.arc__btn { cursor: pointer; }
   width: 100%; padding: 6px 2px 5px; border: 0; border-bottom: 1.5px solid #33302e; background: transparent;
   font: 400 1.1rem var(--body); color: #33302e; border-radius: 0;
 }
-.signup__field input:focus { outline: none; border-bottom-color: #800e13; box-shadow: 0 1.5px 0 #800e13; }
+.signup__field input:focus { outline: none; border-bottom-color: #33302e; box-shadow: 0 1.5px 0 #33302e; }
 .signup__consent { display: flex; gap: 10px; align-items: flex-start; text-align: left; margin: 6px 0 24px; font: 400 0.92rem/1.45 var(--body); color: #33302e; cursor: pointer; }
 .signup__consent input { flex: none; width: 18px; height: 18px; margin: 2px 0 0; accent-color: #33302e; }
 .signup__submit {
@@ -768,7 +768,7 @@ button.arc__btn { cursor: pointer; }
 .signup__msg.is-done { color: #33302e; font-size: 1.15rem; }
 .signup__submit:disabled { opacity: 0.6; cursor: wait; }
 .signup__fine { margin: 12px 0 0; font: italic 400 0.92rem "IM Fell English", Georgia, serif; color: #33302e; }
-.signup__msg { min-height: 1.4em; margin: 14px 0 0; font: italic 400 1rem "IM Fell English", Georgia, serif; color: #800e13; }
+.signup__msg { min-height: 1.4em; margin: 14px 0 0; font: italic 400 1rem "IM Fell English", Georgia, serif; color: #33302e; }
 @media (max-width: 520px) { .signup__row { grid-template-columns: 1fr; } }
 
 /* ---------- the rest of the Writer page: the map runs on below the banner ---------- */
@@ -818,7 +818,7 @@ button.arc__btn { cursor: pointer; }
 .arc-blurb p { margin: 0 0 1.05em; font: 400 clamp(1.05rem, 1.6vw, 1.18rem)/1.7 var(--body); }
 .arc-blurb .arc-blurb__hook { margin: 0 0 0.35em; text-align: center; font: italic 400 clamp(1.35rem, 2.6vw, 1.75rem)/1.35 "IM Fell English", Georgia, serif; color: #33302e; }
 .arc-blurb .arc-blurb__hook--2 { margin-top: 0.55em; margin-bottom: 2.2em; }
-.arc-blurb .arc-blurb__hook--2::after { content: ""; display: block; width: 80px; margin: 22px auto 0; border-top: 1px solid #800e13; }
+.arc-blurb .arc-blurb__hook--2::after { content: ""; display: block; width: 80px; margin: 22px auto 0; border-top: 1px solid rgba(51, 48, 46, 0.45); }
 .arc-blurb .arc-blurb__turn { font: italic 400 clamp(1.15rem, 1.9vw, 1.35rem)/1.4 "IM Fell English", Georgia, serif; text-align: center; margin: 0 0 1em; color: #33302e; }
 .arc-blurb .arc-blurb__comps { margin-top: 2.4em; padding-top: 1.8em; margin-bottom: 0; border-top: 1px solid rgba(51, 48, 46, 0.3); font-style: italic; color: #33302e; }
 .arc-blurb__comps em { font-style: normal; }
@@ -843,17 +843,17 @@ button.arc__btn { cursor: pointer; }
 @media (max-width: 760px) { .arc-faq__art img { opacity: 0.34; } }
 .arc-faq .arc-sheet__kicker { font-size: clamp(1.3rem, 2vw, 1.5rem); }
 @media (max-width: 480px) { .arc-faq .arc-sheet__kicker { font-size: 1.08rem; letter-spacing: 0.1em; } }
-.arc-faq .arc-sheet__kicker::after { content: ""; display: block; width: 80px; margin: 18px auto 0; border-top: 1px solid #800e13; }
+.arc-faq .arc-sheet__kicker::after { content: ""; display: block; width: 80px; margin: 18px auto 0; border-top: 1px solid rgba(51, 48, 46, 0.45); }
 .arc-faq { padding-bottom: clamp(30px, 4vw, 44px); }
 .arc-faq__list { border-bottom: 0; }
-.arc-faq__list::after { content: ""; display: block; width: 80px; margin: clamp(20px, 3vw, 30px) auto 0; border-top: 1px solid #800e13; }
+.arc-faq__list::after { content: ""; display: block; width: 80px; margin: clamp(20px, 3vw, 30px) auto 0; border-top: 1px solid rgba(51, 48, 46, 0.45); }
 .arc-faq__item { border-top: 1px solid rgba(51, 48, 46, 0.3); }
 .arc-faq__item summary {
   display: grid; grid-template-columns: 82px minmax(0, 1fr) 28px; gap: clamp(14px, 2.4vw, 26px); align-items: center;
   padding: 20px 4px; cursor: pointer; list-style: none;
 }
 .arc-faq__item summary::-webkit-details-marker { display: none; }
-.arc-faq__item summary:focus-visible { outline: 2px solid #800e13; outline-offset: 2px; }
+.arc-faq__item summary:focus-visible { outline: 2px solid #33302e; outline-offset: 2px; }
 .arc-faq__icon {
   width: 78px; height: 78px; padding: 6px; overflow: hidden; border-radius: 50%;
   background: rgba(248, 243, 230, 0.4); border: 1px solid rgba(36, 31, 26, 0.6);
@@ -877,7 +877,7 @@ button.arc__btn { cursor: pointer; }
 .arc-faq__q { font: italic 400 clamp(1.15rem, 1.9vw, 1.38rem)/1.4 "IM Fell English", Georgia, serif; color: #33302e; text-wrap: pretty; max-width: 26em; }
 .arc-faq__toggle { position: relative; width: 28px; height: 28px; }
 .arc-faq__toggle::before, .arc-faq__toggle::after {
-  content: ""; position: absolute; left: 6px; right: 6px; top: 50%; border-top: 1.5px solid #800e13; transition: transform 0.3s ease;
+  content: ""; position: absolute; left: 6px; right: 6px; top: 50%; border-top: 1.5px solid #33302e; transition: transform 0.3s ease;
 }
 .arc-faq__toggle::after { transform: rotate(90deg); }
 .arc-faq__item[open] .arc-faq__toggle::after { transform: rotate(0deg); }
@@ -915,22 +915,28 @@ button.arc__btn { cursor: pointer; }
 .arc__count abbr { text-decoration: none; }
 .arc-sheet .arc__count { color: #33302e; margin-top: 14px; text-shadow: none; }
 
-/* red is kept for highlights: the novel's title, small labels, buttons, toggles and rules */
+/* red is kept for the huge titles and the buttons; everything else, emphasis included, is one dark grey */
 .persona-page--writer .arc__title,
-.persona-page--writer .arc-sheet__kicker,
-.persona-page--writer .arc-quote footer,
-.persona-page--writer .arc-blurb__comps .sc,
-.persona-page--writer .arc-faq__a .sc,
 .persona-page--writer .signup__title { color: #800e13; }
-.persona-page--writer .arc-quote blockquote::before { color: #800e13; opacity: 0.6; }
+.persona-page--writer .arc-sheet__kicker, .persona-page--writer .arc-quote footer,
+.persona-page--writer .arc-blurb p, .persona-page--writer .arc-blurb .arc-blurb__hook, .persona-page--writer .arc-blurb .arc-blurb__turn,
+.persona-page--writer .arc-blurb .arc-blurb__comps, .persona-page--writer .arc-blurb__comps .sc,
+.persona-page--writer .arc-faq__q, .persona-page--writer .arc-faq__a p, .persona-page--writer .arc-faq__a .arc-faq__lead, .persona-page--writer .arc-faq__a .sc,
+.persona-page--writer .arc-author p, .persona-page--writer .arc-author__name, .persona-page--writer .arc-sheet__cta p,
+.persona-page--writer .arc-sheet .arc__count, .persona-page--writer .arc__lead { color: #33302e; }
+.persona-page--writer .arc-quote blockquote::before { color: #33302e; opacity: 0.35; }
+.persona-page--writer .arc-author a, .persona-page--writer .arc-faq__a a { color: #33302e; }
 .persona-page--writer .arc__btn { border-color: #800e13; color: #800e13; }
 .persona-page--writer .arc__btn:hover, .persona-page--writer .arc__btn:focus-visible,
 .persona-page--writer .arc__btn--dark { background: #800e13; border-color: #800e13; color: #fffef2; }
 .persona-page--writer .arc__btn--dark:hover, .persona-page--writer .arc__btn--dark:focus-visible { background: #fffef2; color: #800e13; }
 .persona-page--writer .signup__submit { background: #800e13; border-color: #800e13; color: #fffef2; }
 .persona-page--writer .signup__submit:hover, .persona-page--writer .signup__submit:focus-visible { background: #fffef2; color: #800e13; }
-.persona-page--writer .signup__consent input { accent-color: #800e13; }
-.persona-page--writer .arc-author a, .persona-page--writer .arc-faq__a a { color: #800e13; }
+.persona-page--writer .signup__consent input { accent-color: #33302e; }
+/* the rest of the Writer page: labels and links in grey; only the solid buttons keep red */
+.persona-page--writer .works__label, .persona-page--writer .works h4, .persona-page--writer .works .fold-toggle,
+.persona-page--writer .works__more a, .persona-page--writer .works a:not(.btn), .persona-page--writer .works__cite a { color: #33302e; }
+.persona-page--writer .btn--solid { background: #800e13; border-color: #800e13; color: #fffef2; }
 
 /* ---------- Writer page: other published work, back on the ivory page ---------- */
 .works { max-width: 1100px; margin: 0 auto; padding: clamp(48px, 8vw, 96px) var(--gutter) clamp(24px, 4vw, 48px); }
@@ -1001,7 +1007,7 @@ button.arc__btn { cursor: pointer; }
 .fold-toggle {
   display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; margin: 10px 0 0; padding: 12px 0;
   border: 0; border-top: 1px solid rgba(128, 14, 19, 0.25); background: none; cursor: pointer;
-  font: 400 1.05rem "IM Fell English SC", Georgia, serif; letter-spacing: 0.1em; color: #800e13;
+  font: 400 1.05rem "IM Fell English SC", Georgia, serif; letter-spacing: 0.1em; color: #33302e;
 }
 .fold-toggle::after { content: ""; width: 7px; height: 7px; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: translateY(-3px) rotate(45deg); transition: transform 0.2s; }
 .fold-toggle[aria-expanded="true"]::after { transform: translateY(2px) rotate(-135deg); }
@@ -1011,7 +1017,7 @@ button.arc__btn { cursor: pointer; }
    the way back is the rolodex link at the foot of the page, or the rolodex button in the corner */
 .persona-page--writer .site-nav, .persona-page--writer .menu-toggle { display: none !important; }
 /* the Writer page's own palette: coquette pink and paper, with oxblood for accents (no green) */
-body.persona-page--writer { --ivory: #fffef2; --paper: #fffef2; --card: #fffef2; --green-800: #800e13; --green-600: #9b2f33; --green-300: #e9c4c3; --rust: #800e13; }
+body.persona-page--writer { --ivory: #fffef2; --paper: #fffef2; --card: #fffef2; --green-800: #33302e; --green-600: #5a5452; --green-300: #d9d3cf; --rust: #33302e; }
 
 /* the Writer page's masthead carries the author's name in white on a dusty-rose bar, the pink of the cover's nail polish;
    it sits at the top of the page and scrolls away with it */
