@@ -659,7 +659,7 @@ body:not(.has-desk) main { padding-top: 66px; }
   filter: drop-shadow(-22px 30px 26px rgba(16, 32, 22, 0.45)) drop-shadow(-2px 4px 4px rgba(16, 32, 22, 0.3));
 }
 .book3d {
-  --w: min(360px, 34vw); --t: calc(var(--w) * 0.21);       /* the thickness of a full novel (lengths only: depth cannot be a percentage) */
+  --w: min(432px, 40.8vw); --t: calc(var(--w) * 0.21);       /* the thickness of a full novel (lengths only: depth cannot be a percentage) */
   position: relative; width: var(--w); aspect-ratio: 600 / 777;
   transform-style: preserve-3d; transform: rotateX(-8deg) rotateY(22deg) translateX(calc(var(--t) * 0.35));
 }
@@ -677,15 +677,15 @@ body:not(.has-desk) main { padding-top: 66px; }
 .book3d__spine {
   left: calc(var(--t) * -1); top: 0; width: var(--t); height: 100%;
   transform-origin: right center; transform: translateZ(calc(var(--t) / 2)) rotateY(-90deg);
-  background: linear-gradient(90deg, #22342a, #3a5243 30%, #3f584a 55%, #2a3e31);
+  background: linear-gradient(90deg, #2c3c44, #4a6270 30%, #557080 55%, #33464f);
   border-radius: 3px 0 0 3px;
   display: flex; flex-direction: row; align-items: center; justify-content: space-between;   /* with vertical writing, a row runs down the spine */
   padding: 14% 0 9%; color: #f3e3bd;
   writing-mode: vertical-rl;
 }
 .book3d__spine-title {
-  background: #f1d6a2; color: #2a3a30; padding: 0.9em 0.35em;
-  box-shadow: inset 0 0 0 2px #f1d6a2, inset 0 0 0 3px #2a3a30;
+  background: #f6f1e8; color: #2c3c44; padding: 0.9em 0.35em;
+  box-shadow: inset 0 0 0 2px #f6f1e8, inset 0 0 0 3px #2c3c44;
   font: 400 calc(var(--t) * 0.26) / 1 "IM Fell English SC", Georgia, serif; letter-spacing: 0.08em; white-space: nowrap;
 }
 .book3d__spine-author { font: italic 400 calc(var(--t) * 0.24) / 1 "IM Fell English", Georgia, serif; letter-spacing: 0.04em; white-space: nowrap; }
@@ -718,7 +718,7 @@ body:not(.has-desk) main { padding-top: 66px; }
 @media (max-width: 760px) {
   .arc { min-height: 0; }
   .arc__inner { grid-template-columns: 1fr; }
-  .book3d { --w: min(220px, 58vw); }
+  .book3d { --w: min(264px, 70vw); }
   .arc__lead { max-width: 15ch; }
 }
 

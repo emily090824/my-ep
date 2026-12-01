@@ -156,8 +156,8 @@ window.PERSONAS = [
       '<section class="arc" aria-labelledby="arc-title">' +
         '<div class="arc__inner">' +
           '<figure class="arc__book"><div class="book3d">' +
-            '<div class="book3d__front"><img src="assets/blood-of-a-begonia.jpg" width="600" height="777" alt="The Blood of a Begonia by Emily M. Hill: a botanical print of a begonia, the title on a cream label"></div>' +
-            '<div class="book3d__spine" aria-hidden="true"><span class="book3d__spine-title">The Blood of a Begonia</span><span class="book3d__spine-author">Emily M. Hill</span></div>' +
+            '<div class="book3d__front"><img src="assets/blood-of-a-begonia.jpg" width="600" height="777" alt="The Blood of a Begonia by Emily Elizabeth Hill: a painted hand clutching a strand of pearls at her throat, the title in tall white letters"></div>' +
+            '<div class="book3d__spine" aria-hidden="true"><span class="book3d__spine-title">The Blood of a Begonia</span><span class="book3d__spine-author">Emily Elizabeth Hill</span></div>' +
           '</div></figure>' +
           '<div class="arc__copy">' +
             '<p class="arc__lead">Sign up to be an<br> <abbr title="advance reader copy">ARC</abbr> reader of</p>' +
@@ -246,10 +246,10 @@ window.PERSONAS = [
       '</section>' +
       // meet the author
       '<section class="arc-sheet arc-author" aria-labelledby="author-title">' +
-        '<figure class="arc-author__portrait"><img src="assets/headshot.jpg" alt="Emily M. Hill" loading="lazy"></figure>' +
+        '<figure class="arc-author__portrait"><img src="assets/headshot.jpg" alt="Emily Elizabeth Hill" loading="lazy"></figure>' +
         '<div class="arc-author__text">' +
           '<p class="arc-sheet__kicker">Meet the author</p>' +
-          '<h2 class="arc-author__name" id="author-title">Emily M. Hill</h2>' +
+          '<h2 class="arc-author__name" id="author-title">Emily Elizabeth Hill</h2>' +
           '<p>I&rsquo;m a Southern belle like Meredith, drawn to how the Deep South demands much and gives little, especially to women.</p>' +
           '<p>A marketing professional with over eight years of experience, I earned my master&rsquo;s at Old Dominion University, where <a href="https://digitalcommons.odu.edu/communication_etds/35/" rel="noopener">my thesis</a> explored BookTok, community agency, and how readers discover books. I also teach audiences, media analysis, and pop culture as an adjunct professor at ODU and LSU.</p>' +
         '</div>' +
@@ -307,7 +307,7 @@ window.PERSONAS = [
             '<div class="signup__field"><label for="arc-last-name">Last name</label><input id="arc-last-name" name="lastName" type="text" autocomplete="family-name" maxlength="100" required></div>' +
           '</div>' +
           '<div class="signup__field"><label for="arc-email">Email</label><input id="arc-email" name="email" type="email" autocomplete="email" maxlength="254" required></div>' +
-          '<label class="signup__consent"><input name="consent" type="checkbox" value="yes" required><span>I&rsquo;d like to receive an advance reader copy of <em>The Blood of a Begonia</em> and occasional emails from Emily M. Hill about it. I can unsubscribe at any time.</span></label>' +
+          '<label class="signup__consent"><input name="consent" type="checkbox" value="yes" required><span>I&rsquo;d like to receive an advance reader copy of <em>The Blood of a Begonia</em> and occasional emails from Emily Elizabeth Hill about it. I can unsubscribe at any time.</span></label>' +
           '<button class="signup__submit" type="submit">Count me in</button>' +
           '<p class="signup__msg" role="status" aria-live="polite"></p>' +
         '</form>' +
