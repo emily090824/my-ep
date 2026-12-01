@@ -839,8 +839,11 @@ button.arc__btn { cursor: pointer; }
 .arc-faq__main { max-width: 900px; margin: 0 auto; }
 @media (max-width: 760px) { .arc-faq__art img { opacity: 0.24; } }
 .arc-faq .arc-sheet__kicker { font-size: clamp(1.3rem, 2vw, 1.5rem); }
+@media (max-width: 480px) { .arc-faq .arc-sheet__kicker { font-size: 1.08rem; letter-spacing: 0.1em; } }
 .arc-faq .arc-sheet__kicker::after { content: ""; display: block; width: 80px; margin: 18px auto 0; border-top: 1px solid #9b4a2f; }
-.arc-faq__list { border-bottom: 1px solid rgba(29, 49, 36, 0.3); }
+.arc-faq { padding-bottom: clamp(30px, 4vw, 44px); }
+.arc-faq__list { border-bottom: 0; }
+.arc-faq__list::after { content: ""; display: block; width: 80px; margin: clamp(20px, 3vw, 30px) auto 0; border-top: 1px solid #9b4a2f; }
 .arc-faq__item { border-top: 1px solid rgba(29, 49, 36, 0.3); }
 .arc-faq__item summary {
   display: grid; grid-template-columns: 82px minmax(0, 1fr) 28px; gap: clamp(14px, 2.4vw, 26px); align-items: center;
