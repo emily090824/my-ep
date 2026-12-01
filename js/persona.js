@@ -66,7 +66,7 @@
       if (mast) {
         mast.insertAdjacentHTML("afterbegin",
           '<div class="author-head">' + EH_BOOK +
-            '<p><span class="author-head__name">Emily Elizabeth Hill</span>' +
+            '<p><span class="author-head__name">Emily Hill</span>' +
             '<span class="author-head__line">Author of <i>The Blood of a Begonia</i></span></p></div>');
         var fit = function () { document.body.style.setProperty("--head-h", mast.offsetHeight + "px"); };
         fit();
