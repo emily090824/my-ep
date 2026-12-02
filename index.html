@@ -2,6 +2,13 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <script>
+    // emilyhillauthor.com opens straight onto the Writer page; the portfolio rolodex stays at its own address
+    (function () {
+      var h = location.hostname.replace(/^www\./, "");
+      if (h === "emilyhillauthor.com" && !location.search && !location.hash) location.replace("persona.html?p=writer");
+    })();
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Emily Maranto Hill</title>
   <meta name="description" content="Emily Maranto Hill — marketer, academic, writer, and content creator.">
