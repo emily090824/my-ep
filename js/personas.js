@@ -156,7 +156,7 @@ window.PERSONAS = [
       '<section class="arc" aria-labelledby="arc-title">' +
         '<div class="arc__inner">' +
           '<figure class="arc__book"><div class="book3d">' +
-            '<div class="book3d__front"><img src="assets/blood-of-a-begonia.jpg" width="600" height="777" alt="The Blood of a Begonia by Emily Hill: a painted hand clutching a strand of pearls at her throat, the title in tall white letters"></div>' +
+            '<div class="book3d__front"><img src="assets/blood-of-a-begonia.jpg" width="600" height="777" alt="The Blood of a Begonia by Emily Hill: a painted hand clutching a strand of pearls at her throat, the title in tall raspberry capitals"></div>' +
             '<div class="book3d__spine" aria-hidden="true"><span class="book3d__spine-title">The Blood of a Begonia</span><span class="book3d__spine-author">Emily Hill</span></div>' +
           '</div></figure>' +
           '<div class="arc__copy">' +
